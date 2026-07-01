@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Southern Sri Lanka Attractions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-section {
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .main-hero {
+            height: 500px;
+        }
+        .location-hero {
+            height: 400px;
+            cursor: pointer;
+        }
+        .overlay {
+            background: rgba(0, 0, 0, 0.5);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-section h2 {
+            font-size: 4rem; /* Larger font size */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Improved visibility with shadow */
+        }
+    </style>
+</head>
+<body>
+    <section class="main-hero hero-section" style="background-image: url('https://www.ministryofvillas.com/wp-content/uploads/2017/10/sri-lanka-koggala-beach.jpg');">
+        <div class="overlay">
+            <div class="container">
+                <h1 class="display-4">
+Welcome to Visitors of Sri Lanka Air Force Station Koggala Holiday Homes</h1>
+                <p class="lead">Nestled 14 km south of Galle, SLAF Station Koggala offers stunning views of the Koggala Lagoon and the sea, with comfortable holiday homes for personnel and guests. This guide helps you explore our exquisite menu and nearby attractions in Southern Sri Lanka while enjoying your stay at this historic site, rich in WWII heritage and modern recreational facilities.</p>
+            </div>
+        </div>
+        <div class="pdf-buttons" style="position: absolute; bottom: 200px; right: 20px; display: flex; gap: 10px;">
+            <button onclick="window.open('tel_book.pdf', '_blank')" class="btn btn-secondary">📞 TELEPHONE</button>
+        </div>
+    </section>
+
+    <section id="koggala" class="container my-5">
+        <div class="location-hero hero-section" style="background-image: url('https://www.ministryofvillas.com/wp-content/uploads/2017/10/sri-lanka-koggala-beach.jpg');" data-bs-toggle="collapse" data-bs-target="#koggala-places" aria-expanded="false" aria-controls="koggala-places">
+            <div class="overlay">
+                <h2>Koggala</h2>
+            </div>
+        </div>
+        <div class="row mt-4 collapse" id="koggala-places"></div>
+    </section>
+
+    <section id="galle" class="container my-5">
+        <div class="location-hero hero-section" style="background-image: url('https://thumbs.dreamstime.com/b/view-fort-galle-lighthouse-sri-lanka-sunset-beautiful-travel-vacation-theme-294602992.jpg');" data-bs-toggle="collapse" data-bs-target="#galle-places" aria-expanded="false" aria-controls="galle-places">
+            <div class="overlay">
+                <h2>Galle</h2>
+            </div>
+        </div>
+        <div class="row mt-4 collapse" id="galle-places"></div>
+    </section>
+
+    <section id="matara" class="container my-5">
+        <div class="location-hero hero-section" style="background-image: url('https://www.srilankaclassytours.com/medias/place/big/583/thumb.jpg');" data-bs-toggle="collapse" data-bs-target="#matara-places" aria-expanded="false" aria-controls="matara-places">
+            <div class="overlay">
+                <h2>Matara</h2>
+            </div>
+        </div>
+        <div class="row mt-4 collapse" id="matara-places"></div>
+    </section>
+
+    <section id="restaurants" class="container my-5">
+        <div class="location-hero hero-section" style="background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/f0/08/4e/indoor-dining-space-at.jpg?w=900&h=500&s=1);" data-bs-toggle="collapse" data-bs-target="#restaurants-places" aria-expanded="false" aria-controls="restaurants-places">
+            <div class="overlay">
+                <h2>Restaurants</h2>
+            </div>
+        </div>
+        <div class="row mt-4 collapse" id="restaurants-places"></div>
+    </section>
+
+    <section id="menu" class="container my-5">
+        <div class="location-hero hero-section" style="background-image: url(https://www.anim8.lk/wp-content/uploads/2025/01/SSS_1_optimized_2000-scaled.jpg);" data-bs-toggle="collapse" data-bs-target="#menu-places" aria-expanded="false" aria-controls="menu-places">
+            <div class="overlay">
+                <h2>Menu</h2>
+            </div>
+        </div>
+        <div class="row mt-4 collapse" id="menu-places"></div>
+    </section>
+
+    <script src="places.js"></script>
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
